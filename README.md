@@ -33,4 +33,5 @@ Visando validações Web, optei pela aplicação de uma variação do **Page Obj
 - Clean Code: Boas práticas para elaboração de código;
 - Git Flow: Prática para fluxo de código entre branchs e feature-branchs;
 - Commit Semantico: Prática de aplicação de tags para facilitar a leitura de commits;
-- Comentários mais extensos: mesmo divergindo das boas práticas, estarão sendo aplicados comentários para detalhar o formato de trabalho e decisões.
+
+*Mesmo divergindo das boas práticas, alguns comentários serão aplicados para detalhar o formato de trabalho e decisões.*
