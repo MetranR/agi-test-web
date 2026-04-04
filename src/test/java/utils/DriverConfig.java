@@ -3,7 +3,7 @@ package utils;
 public class DriverConfig {
 
     public static String getBrowser() {
-        return System.getProperty("browser", "chrome");
+        return System.getProperty("browser", "chorme");
     }
 
     public static boolean isHeadless() {
