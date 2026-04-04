@@ -11,7 +11,7 @@ public class HomePage {
         this.driver = driver;
     }
 
-    //iniciar mapeamento de elementos
-    //private By username = By.id("username");
+    public static final By BOTAO_PESQUISAR = By.xpath("//*[@class='slide-search astra-search-icon'][@role='button']");
+    public static final By CAMPO_PESQUISAR = By.id("search-field");
 
 }
