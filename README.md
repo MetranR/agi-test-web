@@ -2,7 +2,11 @@
 Repositório dedicado à elaboração de desafio técnico. Foi iniciado a partir do gitHub, contemplando o arquivo de exceção (ignore) e o arquivo guia (readme), neste estarão descritos os passos para configurar e executar o projeto, além da stack escolhida e a abordagem que será seguida.
 
 # Configuração do projeto
-(...em construção)
+...em construção:
+    Versão java
+    Navegador x Ambiente
+    DriverConfig
+
 
 # Estrutura de projeto
 ### Stack
