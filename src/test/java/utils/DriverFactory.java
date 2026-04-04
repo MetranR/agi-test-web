@@ -96,7 +96,7 @@ public class DriverFactory {
     }
 
     public static void quitDriver() {
-        if (driverThread.get() != null) {
+        if (getDriver() != null) {
             driverThread.get().quit();
             driverThread.remove();
         }
